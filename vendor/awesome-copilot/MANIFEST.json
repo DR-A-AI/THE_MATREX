@@ -1,9 +1,9 @@
 {
   "upstream": "https://github.com/github/awesome-copilot",
   "ref": "main",
-  "commit": "1db13942ffcb54ad2ebe87ce36d0683a898050e1",
-  "permalink": "https://github.com/github/awesome-copilot/tree/1db13942ffcb54ad2ebe87ce36d0683a898050e1",
-  "synced_at": "2026-12-14T20:53:24Z",
-  "counts": { "skills": 1582, "agents": 225, "instructions": 196 },
+  "commit": "ff621dadd3b03a0494ee6cc1ed6a51972288839f",
+  "permalink": "https://github.com/github/awesome-copilot/tree/ff621dadd3b03a0494ee6cc1ed6a51972288839f",
+  "synced_at": "2026-12-21T11:49:19Z",
+  "counts": { "skills": 1614, "agents": 225, "instructions": 196 },
   "missing": 0
 }
